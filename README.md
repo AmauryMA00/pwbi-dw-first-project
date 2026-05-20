@@ -3,17 +3,17 @@ First project of Power BI and the continuation of my previous Data Warehouse pro
 
 ## Overview
 This project extends a previous SQL Data Warehouse project by reusing its datasets and evolving them into a Power BI analysis workflow enhanced with a locally hosted LLM.
-
+[Link to the previous DataWarehouse project](https://github.com/AmauryMA00/pwbi-dw-first-project)
 ## Project Workflow
 
 1. Load the source data
-   - Imported the datasets from my previous SQL Data Warehouse project, which is also available in this GitHub repository.
+   - Imported the datasets from my previous SQL Data Warehouse project, which is also available in my GitHub.
    - Reused the existing data foundation to continue the analysis in Power BI.
    - Kept the project connected to the original warehouse logic and structure.
 
 2. Build the Power BI model
    - Loaded the data into Power BI.
-   - Created new measures to improve the analytical model. In the next section I'll describe the creation of them.
+   - Created new measures to improve the analytical model. All the measures are on the [PowerBi Report](Dashboard.pbix).
    - Expanded the report with additional business logic for deeper analysis.
 
 3. Capture the baseline version
@@ -31,8 +31,8 @@ This project extends a previous SQL Data Warehouse project by reusing its datase
    - Prepared it to work as a private local AI environment for dataset analysis.
    - Used this approach to explore better insights without depending on external cloud tools.
 
-5. Connect the LLM to the MacBook Air
-   - Connected the local LLM over the network to my MacBook Air M5.
+5. Connect the LLM to the MacBook
+   - Connected the local LLM(Windows) over the network to my MacBook.
    - Used the MacBook as the main device to interact with the model.
    - Created a workflow where the model runs on Windows while queries are made from macOS.
 
@@ -60,9 +60,6 @@ This project extends a previous SQL Data Warehouse project by reusing its datase
    ![Page 1 Figma](resources/img/page1_after.png)
    ![Page 2 Figma](resources/img/page2_after.png)
    ![Page 3 Figma](resources/img/page3_after.png)
-
-## Creation of Measures
-
 
 ## Notes
 * I chosed to not use a map in the 'Overview' section mostly because the actual dataset only has 7 values distinct, so I thought it was better user experience if we have bar charts instead of a map with only 6 countries.
